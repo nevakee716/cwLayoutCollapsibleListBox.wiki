@@ -1,5 +1,5 @@
 # Description
-This layout allows you to expand or collapse the Layout List Box.
+This layout allows you to expand or collapse the Layout List Box. It can also be used in tableComplexe
 
 # Installation  
 [https://github.com/casewise/cpm/wiki](https://github.com/casewise/cpm/wiki)  
@@ -11,6 +11,8 @@ Create the following structure :
 
 You can collapse the list box by default by checking the dedicated option :  
 <img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/2.JPG" style="width:95%" />  
+
+## Options
 
 ## Result  
 Below is a screenshot of what you get once your layout is deployed.    
