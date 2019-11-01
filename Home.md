@@ -33,3 +33,8 @@ Below is a screenshot of what you get once your layout is deployed.
 <img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/3.JPG" style="width:95%" />  
  
 <img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/4.JPG" style="width:95%" /> 
+
+## Exemple with complexe table
+  
+<img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/5.JPG" style="width:95%" />   
+<img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/6.JPG" style="width:95%" /> 
