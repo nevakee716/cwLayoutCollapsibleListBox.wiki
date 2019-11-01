@@ -14,6 +14,20 @@ You can collapse the list box by default by checking the dedicated option :
 
 ## Options
 
+### Collapse by default : 
+Check if you want the layout to be reduce by default
+
+### Title : 
+Indicate the text inside the header of the layout, if blank it will display the name of the node
+
+### Display Title only if data : 
+If you check this option, if there is no association the header won't be display
+
+
+
+
+
+
 ## Result  
 Below is a screenshot of what you get once your layout is deployed.    
 <img src="https://github.com/JGrndn/cwLayoutCollapsibleListBox/blob/master/screen/3.JPG" style="width:95%" />  
